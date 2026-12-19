@@ -1025,7 +1025,7 @@ dependencies = [
 requires-dist = [
     { name = "clickhouse-connect", specifier = ">=0.8.0" },
     { name = "elasticsearch", specifier = ">=8.0.0,<9.0.0" },
-    { name = "mcp", extras = ["cli"], specifier = ">=1.2.0" },
+    { name = "mcp", extras = ["cli"], specifier = ">=1.2,<2" },
 ]
 
 [[package]]
